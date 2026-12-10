@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JP Craft Apps | 日本Shopifyストア専用ネイティブアプリ開発（風林火山株式会社）</title>
+  <meta name="description" content="大阪の日本法人・風林火山株式会社が開発するShopify日本ストア専用アプリ群。売上コミッション0%の完全固定月額で、特商法・適格請求書（インボイス）・ヤマトB2/佐川Shift-JIS CSV・熨斗（のし）をワンストップ自動化。" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --indigo: #1e293b;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, system-ui, sans-serif;
+      color: var(--navy);
+      background: #ffffff;
+      line-height: 1.75;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e294a 100%);
+      color: #fff;
+      padding: 20px 24px 72px;
+    }
+    .container { max-width: 1080px; margin: 0 auto; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-weight: 800; font-size: 18px; letter-spacing: 0.04em; color: #fff; text-decoration: none; }
+    .brand span { color: #34d399; }
+    .nav-links { display: flex; gap: 22px; font-size: 14px; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: #fff; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.28; margin: 0 0 18px; font-weight: 800; }
+    .hero-sub { font-size: 17px; color: #cbd5e1; max-width: 760px; margin: 0 0 30px; }
+    .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--emerald); color: #fff; }
+    .btn-secondary { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    section { padding: 64px 24px; }
+    .section-alt { background: var(--bg); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    h2 { font-size: 26px; margin: 0 0 10px; }
+    .lead { color: var(--muted); margin: 0 0 32px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      color: #065f46;
+      margin-bottom: 10px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+    .card ul { margin: 0 0 18px; padding-left: 18px; font-size: 13px; color: #334155; }
+    .price-line { font-weight: 800; font-size: 15px; color: var(--navy); margin-bottom: 12px; }
+    .card-links { display: flex; gap: 12px; font-size: 13px; font-weight: 700; }
+    .card-links a { color: #005bd3; text-decoration: none; }
+    .partner-box {
+      background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: 16px;
+      padding: 32px;
+    }
+    table.company {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    table.company th, table.company td { padding: 14px 18px; border-bottom: 1px solid var(--border); text-align: left; }
+    table.company th { width: 28%; background: #f8fafc; font-weight: 700; }
+    footer { background: var(--navy); color: #94a3b8; padding: 36px 24px; font-size: 13px; }
+    footer a { color: #cbd5e1; text-decoration: none; margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#">JP <span>Craft</span> Apps</a>
+        <div class="nav-links">
+          <a href="#apps">アプリ一覧</a>
+          <a href="#why">選ばれる理由</a>
+          <a href="#partners">制作会社様へ</a>
+          <a href="#company">運営会社</a>
+        </div>
+      </nav>
+      <div class="hero-badge">大阪発・日本法人開発 / 売上コミッション 0%</div>
+      <h1>日本のShopifyストア運営を、<br />本当に必要な4つのネイティブアプリで自動化。</h1>
+      <p class="hero-sub">
+        海外製アプリの不自然な日本語や高額な売上％手数料から卒業。特定商取引法・インボイス適格請求書・ヤマトB2/佐川Shift-JIS CSV・熨斗（のし）まで、日本の商習慣に100%準拠した完全固定月額アプリを提供します。
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#apps">4つの日本専用アプリを見る</a>
+        <a class="btn btn-secondary" href="#partners">Shopify制作会社パートナー連携</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="apps">
+    <div class="container">
+      <h2>JP Craft Apps ラインナップ（日本ストア完全対応）</h2>
+      <p class="lead">すべて Online Store 2.0 準拠・Shopify公式マネージド課金（売上コミッション 0%）・日本語ネイティブサポート。</p>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <span class="tag">開店必須・無料プランあり</span>
+            <h3>JP Tokushoho &amp; Legal Shield</h3>
+            <p>特定商取引法第11条（法定14項目）・地域別配送料テーブル・APPI準拠プライバシーを最短1分でShopifyへ自動公開。</p>
+            <ul>
+              <li>業種別4プリセット（食品8%・予約販売・古物商）</li>
+              <li>個人事業主「請求時遅滞なく開示」ワンタッチ対応</li>
+              <li>OS 2.0 フッター法務リンク＆T番号バッジ付属</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-line">Free $0 / Pro $7 / Business $15（月額）</div>
+            <div class="card-links">
+              <a href="https://jp-tokushoho.onrender.com/demo" target="_blank" rel="noreferrer">ライブデモ →</a>
+              <a href="https://jp-tokushoho.onrender.com/support" target="_blank" rel="noreferrer">サポート</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">インボイス制度完全対応</span>
+            <h3>JP Invoice &amp; Receipt Pro</h3>
+            <p>国税庁T番号・8%/10%税率別集計・SVG角印付きの適格請求書・領収書・納品書PDFをワンクリック発行。</p>
+            <ul>
+              <li>購入者セルフ発行ポータル（宛名・但し書き編集）</li>
+              <li>SVG社印（角印）自動生成＆インボイス準拠レイアウト</li>
+              <li>Shopify注文データとリアルタイム同期</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-line">Free $0 / Starter $15 / Pro $35 / Biz $69</div>
+            <div class="card-links">
+              <a href="https://jp-invoice-pro.onrender.com/demo" target="_blank" rel="noreferrer">ライブデモ →</a>
+              <a href="https://jp-invoice-pro.onrender.com/receipt?demo=1" target="_blank" rel="noreferrer">領収書サンプル</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">文字化けゼロ・Shift-JIS</span>
+            <h3>JP Carrier CSV &amp; Delivery Slot</h3>
+            <p>ヤマトB2クラウド・佐川e飛伝III・日本郵便の送り状CSVを真のShift-JIS（CP932）で一括出力＋配送日時指定。</p>
+            <ul>
+              <li>全角/半角・+81電話番号・16文字住所自動分割クレンジング</li>
+              <li>OS 2.0 商品ページ お届け日時・時間帯・置き配指定ブロック</li>
+              <li>当日締め時間・定休日・最短発送リードタイム自動計算</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-line">Free $0 / Starter $12 / Pro $25 / Biz $49</div>
+            <div class="card-links">
+              <a href="https://jp-carrier-csv.onrender.com/demo" target="_blank" rel="noreferrer">ライブデモ →</a>
+              <a href="https://jp-carrier-csv.onrender.com/support" target="_blank" rel="noreferrer">サポート</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">ギフト・お中元・お歳暮</span>
+            <h3>Noshi Studio JP</h3>
+            <p>日本の贈答文化に合わせた熨斗（のし・紅白蝶結び/結び切り・表書き・名入れ）とギフト包装を商品ページへ簡単導入。</p>
+            <ul>
+              <li>OS 2.0 テーマブロックでテーマコード改変ゼロ</li>
+              <li>注文属性へ自動保存し出荷作業のミスを防止</li>
+              <li>食品・スイーツ・百貨店系ギフトECに最適</li>
+            </ul>
+          </div>
+          <div>
+            <div class="price-line">Free $0 / Starter $9 / Pro $19 / Biz $29</div>
+            <div class="card-links">
+              <a href="https://noshi-studio-jp.onrender.com/support" target="_blank" rel="noreferrer">サポート・詳細 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="section-alt">
+    <div class="container">
+      <h2>日本のストアオーナーに選ばれる3つの約束</h2>
+      <div class="grid" style="margin-top: 24px;">
+        <div class="card">
+          <h3>1. 売上コミッション 0%</h3>
+          <p>売上が伸びても手数料で利益を削られない完全固定月額。すべての有料プランに7日間の無料トライアルを用意しています。</p>
+        </div>
+        <div class="card">
+          <h3>2. 日本の商習慣ネイティブ</h3>
+          <p>Shift-JIS（CP932）送り状、軽減税率8%/10%、国税庁インボイスT番号、特商法第11条など、日本実務の細かい仕様を妥協なく実装。</p>
+        </div>
+        <div class="card">
+          <h3>3. 大阪の日本法人による直接サポート</h3>
+          <p>風林火山株式会社（大阪市）の開発チームが日本語で直接サポート。開発ストアでの無料テスト利用にも完全対応しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners">
+    <div class="container">
+      <div class="partner-box">
+        <h2>Shopify制作会社・フリーランス構築パートナー様へ</h2>
+        <p style="margin: 8px 0 18px; color: #1e293b; font-size: 15px;">
+          クライアント様向けShopify日本ストア構築において、JP Craft Appsの全アプリは<strong>パートナー開発ストアでの無料テスト検証に完全対応</strong>しています。導入サポート・複数ストア導入のご相談は下記メールまでお気軽にご連絡ください。
+        </p>
+        <a class="btn btn-primary" href="mailto:yuminagaoten925@gmail.com?subject=JP%20Craft%20Apps%20パートナー連携のご相談">
+          パートナー連携・導入相談メールを送る
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="company" class="section-alt">
+    <div class="container">
+      <h2>運営会社情報</h2>
+      <table class="company" style="margin-top: 20px;">
+        <tbody>
+          <tr><th>会社名</th><td>風林火山株式会社（Fuurinkazan Co., Ltd. / ブランド名：JP Craft Apps）</td></tr>
+          <tr><th>法人番号</th><td>4-1200-0126-2953</td></tr>
+          <tr><th>設立</th><td>2024年3月4日（資本金 3,000万円）</td></tr>
+          <tr><th>所在地</th><td>〒544-0022 大阪府大阪市生野区舎利寺 2-3-23-2階</td></tr>
+          <tr><th>事業内容</th><td>Shopify向け日本EC特化SaaSアプリ開発・運営、データAPI開発</td></tr>
+          <tr><th>お問い合わせ</th><td><a href="mailto:yuminagaoten925@gmail.com">yuminagaoten925@gmail.com</a>（平日 10:00〜17:00 JST）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <div>© 2026 Fuurinkazan Co., Ltd. (風林火山株式会社) / JP Craft Apps. All rights reserved.</div>
+      <div>
+        <a href="https://jp-tokushoho.onrender.com/privacy" target="_blank" rel="noreferrer">Privacy Policy</a>
+        <a href="https://jp-tokushoho.onrender.com/support" target="_blank" rel="noreferrer">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
