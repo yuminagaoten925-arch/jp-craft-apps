@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SLA &amp; Escalation Radar for Jira — Documentation, Privacy &amp; Security | Fuurinkazan Labs</title>
+  <meta name="description" content="Zero-egress Runs on Atlassian Jira SLA countdown, breach escalation radar, and SOC2/ISO20000 SLA compliance audit CSV studio." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #172B4D; background: #F4F5F7; margin: 0; line-height: 1.65; }
+    .hero { background: linear-gradient(135deg, #091E42, #172B4D 60%, #BF2600); color: #fff; padding: 48px 24px; }
+    .container { max-width: 920px; margin: 0 auto; }
+    .badge { display: inline-block; background: #36B37E; color: #fff; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; }
+    h1 { margin: 12px 0 8px; font-size: 36px; }
+    .sub { color: #DEEBFF; font-size: 17px; margin: 0; }
+    main { padding: 32px 24px 64px; }
+    .card { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(9,30,66,0.08); }
+    h2 { margin-top: 0; color: #091E42; font-size: 22px; border-bottom: 2px solid #EBECF0; padding-bottom: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: #EBECF0; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #DFE1E6; padding: 10px 12px; text-align: left; }
+    th { background: #F4F5F7; }
+    footer { text-align: center; color: #5E6C84; font-size: 13px; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">RUNS ON ATLASSIAN · ZERO EXTERNAL DATA EGRESS</span>
+      <h1>SLA &amp; Escalation Radar for Jira</h1>
+      <p class="sub">Real-time Priority SLA Countdowns, 1-Click Breach Escalations &amp; SOC2 / ISO20000 Compliance Audit CSV — 100% inside Atlassian Cloud.</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" id="overview">
+      <h2>1. Quick Start Documentation</h2>
+      <ul>
+        <li><strong>SLA Command Center (Jira Apps Menu → SLA &amp; Escalation Radar):</strong> Monitor SLA compliance rate, Breached/At-Risk/On-Track counts, filter urgent queues, post 1-click escalation comments, save weekly audit snapshots in Forge KVS, and copy SOC2/ISO20000 CSV audit logs or EN/JA escalation briefs.</li>
+        <li><strong>Issue-Level SLA Timer (Any Jira Issue):</strong> View real-time elapsed vs. target SLA hours, apply per-ticket SLA target overrides (2h–72h), and post structured escalation notices directly onto the ticket.</li>
+        <li><strong>Rovo Agent &amp; MCP:</strong> Ask <em>SLA Radar Operations Assistant</em> in Atlassian Rovo to check priority policies, scan projects for breached tickets, or log escalation notes.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="security">
+      <h2>2. Data Security, Privacy &amp; Runs on Atlassian Architecture</h2>
+      <table>
+        <thead><tr><th>Security Control</th><th>SLA &amp; Escalation Radar Implementation</th></tr></thead>
+        <tbody>
+          <tr><td><strong>External Network Egress</strong></td><td><strong>None (0 external domains).</strong> <code>permissions.external</code> is intentionally omitted. Customer Jira data never leaves Atlassian Cloud.</td></tr>
+          <tr><td><strong>Compute &amp; Storage</strong></td><td>100% Atlassian Forge (<code>nodejs24.x</code>, native UI Kit, <code>@forge/kvs</code> encrypted storage).</td></tr>
+          <tr><td><strong>Least-Privilege Scopes</strong></td><td><code>read:jira-work</code>, <code>write:jira-work</code> (only when a user clicks Post Escalation Alert), <code>storage:app</code> (SLA policy, overrides, audit snapshots).</td></tr>
+          <tr><td><strong>Data Retention &amp; Deletion</strong></td><td>Zero external databases or third-party analytics. Deleting snapshots or uninstalling the app removes data immediately.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="support">
+      <h2>3. Vendor &amp; Support Contact</h2>
+      <ul>
+        <li><strong>Vendor:</strong> Fuurinkazan Labs / Fuurinkazan Co., Ltd. (風林火山株式会社)</li>
+        <li><strong>Address:</strong> 2-3-23-2F Shariji, Ikuno-ku, Osaka, Osaka 544-0022, Japan</li>
+        <li><strong>Support Email:</strong> <a href="mailto:yuminagaoten925@gmail.com">yuminagaoten925@gmail.com</a> (Response SLA: within 1 business day, EN / JA)</li>
+      </ul>
+    </section>
+  </main>
+  <footer>&copy; 2026 Fuurinkazan Labs (Fuurinkazan Co., Ltd.) — Runs on Atlassian Forge</footer>
+</body>
+</html>
