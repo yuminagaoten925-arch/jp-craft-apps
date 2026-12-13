@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShipNote Pro for Jira — Documentation, Privacy & Security | Fuurinkazan Labs</title>
+  <meta name="description" content="Zero-egress Runs on Atlassian Jira Release Notes, Sprint Changelog & SOC2/ISO27001 Audit Export Studio by Fuurinkazan Labs." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #172B4D; background: #F4F5F7; margin: 0; line-height: 1.65; }
+    .hero { background: linear-gradient(135deg, #091E42, #0052CC); color: #fff; padding: 48px 24px; }
+    .container { max-width: 920px; margin: 0 auto; }
+    .badge { display: inline-block; background: #36B37E; color: #fff; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.4px; }
+    h1 { margin: 12px 0 8px; font-size: 36px; }
+    .sub { color: #DEEBFF; font-size: 17px; margin: 0; }
+    main { padding: 32px 24px 64px; }
+    .card { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(9,30,66,0.08); }
+    h2 { margin-top: 0; color: #091E42; font-size: 22px; border-bottom: 2px solid #EBECF0; padding-bottom: 8px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { background: #EBECF0; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #DFE1E6; padding: 10px 12px; text-align: left; }
+    th { background: #F4F5F7; }
+    footer { text-align: center; color: #5E6C84; font-size: 13px; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">RUNS ON ATLASSIAN · ZERO EXTERNAL DATA EGRESS</span>
+      <h1>ShipNote Pro for Jira</h1>
+      <p class="sub">1-Click Release Notes, Executive Sprint Briefs, SOC2/ISO27001 Change Audit CSV &amp; Bilingual EN/JA Changelogs — 100% inside Atlassian Cloud.</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" id="overview">
+      <h2>1. Quick Start Documentation</h2>
+      <ul>
+        <li><strong>Release Notes Studio (Jira Apps Menu → ShipNote Pro):</strong> Select a Jira Project, optional Fix Version, Issue Scope (All Recent / Done Only / Last 14 or 30 Days), or custom JQL. Choose from 4 output formats (Customer Markdown, Executive Brief, SOC2/ISO Audit CSV, Japanese Release Notes), edit inline, save versioned snapshots in Forge KVS, or publish a Release Sign-Off Issue directly in Jira.</li>
+        <li><strong>Issue-Level Release Snippet Panel (Any Jira Issue):</strong> Open the <em>ShipNote Release Snippet</em> panel to rewrite developer summaries into customer-friendly copy (Customer / Executive / Technical / Japanese), exclude internal tickets from public release notes, or attach approved snippets as Jira comments.</li>
+        <li><strong>Rovo Agent &amp; MCP:</strong> Ask <em>ShipNote Release Assistant</em> in Atlassian Rovo to list project versions, generate formatted release notes, or save snapshots.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="security">
+      <h2>2. Data Security, Privacy &amp; Runs on Atlassian Architecture</h2>
+      <table>
+        <thead>
+          <tr><th>Security Control</th><th>ShipNote Pro Implementation</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>External Network Egress</strong></td><td><strong>None (0 external domains).</strong> <code>permissions.external</code> is intentionally omitted. Customer Jira data never leaves Atlassian Cloud.</td></tr>
+          <tr><td><strong>Compute &amp; Storage</strong></td><td>100% Atlassian Forge (<code>nodejs24.x</code>, native UI Kit, <code>@forge/kvs</code> encrypted app storage).</td></tr>
+          <tr><td><strong>Least-Privilege Scopes</strong></td><td><code>read:jira-work</code> (read projects, versions, issues), <code>write:jira-work</code> (only when a user clicks Publish Release Issue or Attach Comment), <code>storage:app</code> (save brand header, snippets, and release snapshots).</td></tr>
+          <tr><td><strong>Third-Party AI / Analytics</strong></td><td>Zero third-party APIs, zero external telemetry, zero cookies, zero data retention outside your Atlassian Forge tenant.</td></tr>
+          <tr><td><strong>Data Deletion</strong></td><td>Uninstalling ShipNote Pro from your Jira site removes app access immediately. Snapshots can be deleted individually inside the Saved Snapshots tab at any time.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="support">
+      <h2>3. Vendor &amp; Support Contact</h2>
+      <ul>
+        <li><strong>Vendor:</strong> Fuurinkazan Labs / Fuurinkazan Co., Ltd. (風林火山株式会社)</li>
+        <li><strong>Address:</strong> 2-3-23-2F Shariji, Ikuno-ku, Osaka, Osaka 544-0022, Japan</li>
+        <li><strong>Support Email:</strong> <a href="mailto:yuminagaoten925@gmail.com">yuminagaoten925@gmail.com</a> (Response SLA: within 1 business day, English &amp; Japanese)</li>
+      </ul>
+    </section>
+  </main>
+  <footer>&copy; 2026 Fuurinkazan Labs (Fuurinkazan Co., Ltd.) — Runs on Atlassian Forge</footer>
+</body>
+</html>
