@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuminagaoten925-arch.github.io/jp-craft-apps/sitemap.xml
