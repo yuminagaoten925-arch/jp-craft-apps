@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadConfirm for Confluence — Documentation, Privacy &amp; Security | Fuurinkazan Labs</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #172B4D; background: #F4F5F7; margin: 0; line-height: 1.65; }
+    .hero { background: linear-gradient(135deg, #091E42, #006644); color: #fff; padding: 48px 24px; }
+    .container { max-width: 920px; margin: 0 auto; }
+    .badge { display: inline-block; background: #36B37E; color: #fff; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; }
+    h1 { margin: 12px 0 8px; font-size: 36px; }
+    .sub { color: #DEEBFF; font-size: 17px; margin: 0; }
+    main { padding: 32px 24px 64px; }
+    .card { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(9,30,66,0.08); }
+    h2 { margin-top: 0; color: #091E42; font-size: 22px; border-bottom: 2px solid #EBECF0; padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #DFE1E6; padding: 10px 12px; text-align: left; }
+    th { background: #F4F5F7; }
+    code { background: #EBECF0; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    footer { text-align: center; color: #5E6C84; font-size: 13px; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">RUNS ON ATLASSIAN · ZERO EXTERNAL DATA EGRESS</span>
+      <h1>ReadConfirm for Confluence</h1>
+      <p class="sub">Mandatory Policy &amp; SOP Read-Receipts, Version-Aware Re-Confirmation &amp; ISO27001 / SOC2 / HIPAA Audit CSV — 100% inside Atlassian Cloud.</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" id="overview">
+      <h2>1. Quick Start Documentation</h2>
+      <ul>
+        <li><strong>Policy Sign-Off Tracker (Confluence Apps Menu → ReadConfirm):</strong> Mark security policies, HR handbooks, and SOPs as mandatory read-receipt pages, track version-aware completion %, record 1-click signed acknowledgments, save audit snapshots in Forge KVS, and export ISO27001/SOC2/HIPAA CSV trails or bilingual EN/JA compliance briefs.</li>
+        <li><strong>Page Byline Sign-Off (Every Confluence Page):</strong> Readers click <em>ReadConfirm Sign-Off</em> right below the page title and click <em>I Have Read &amp; Acknowledge</em> to record their page-version receipt in encrypted Forge storage.</li>
+        <li><strong>Rovo Agent &amp; MCP:</strong> Ask <em>ReadConfirm Policy Assistant</em> in Atlassian Rovo to inspect completion rates and compliance policies.</li>
+      </ul>
+    </section>
+    <section class="card" id="security">
+      <h2>2. Data Security, Privacy &amp; Runs on Atlassian Architecture</h2>
+      <table>
+        <thead><tr><th>Security Control</th><th>ReadConfirm Implementation</th></tr></thead>
+        <tbody>
+          <tr><td><strong>External Network Egress</strong></td><td><strong>None (0 external domains).</strong> <code>permissions.external</code> is omitted so Confluence pages and sign-off records never leave Atlassian Cloud.</td></tr>
+          <tr><td><strong>Compute &amp; Storage</strong></td><td>100% Atlassian Forge (<code>nodejs24.x</code>, UI Kit native, <code>@forge/kvs</code> encrypted app storage).</td></tr>
+          <tr><td><strong>Least-Privilege Scopes</strong></td><td><code>read:page:confluence</code>, <code>read:space:confluence</code>, <code>storage:app</code> (strictly read-only on Confluence content).</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card" id="support">
+      <h2>3. Vendor &amp; Support Contact</h2>
+      <p><strong>Vendor:</strong> Fuurinkazan Labs / Fuurinkazan Co., Ltd. (風林火山株式会社), 2-3-23-2F Shariji, Ikuno-ku, Osaka 544-0022, Japan<br />
+      <strong>Support Email:</strong> <a href="mailto:yuminagaoten925@gmail.com">yuminagaoten925@gmail.com</a> (1 business day SLA, EN / JA)</p>
+    </section>
+  </main>
+  <footer>&copy; 2026 Fuurinkazan Labs (Fuurinkazan Co., Ltd.) — <a href="./atlassian-suite.html">View All Atlassian Apps</a></footer>
+</body>
+</html>
