@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decision &amp; ADR Log for Confluence — Documentation, Support &amp; Security | Fuurinkazan Labs</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #172B4D; background: #F4F5F7; margin: 0; line-height: 1.65; }
+    .hero { background: linear-gradient(135deg, #091E42, #00768A); color: #fff; padding: 48px 24px; }
+    .container { max-width: 920px; margin: 0 auto; }
+    .badge { display: inline-block; background: #36B37E; color: #fff; font-weight: 700; font-size: 12px; padding: 4px 12px; border-radius: 999px; }
+    h1 { margin: 12px 0 8px; font-size: 36px; }
+    .sub { color: #DEF5FF; font-size: 17px; margin: 0; }
+    main { padding: 32px 24px 64px; }
+    .card { background: #fff; border-radius: 12px; padding: 24px 28px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(9,30,66,0.08); }
+    h2 { margin-top: 0; color: #091E42; font-size: 22px; border-bottom: 2px solid #EBECF0; padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+    th, td { border: 1px solid #DFE1E6; padding: 10px 12px; text-align: left; }
+    th { background: #F4F5F7; }
+    code { background: #EBECF0; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    a.btn { display: inline-block; background: #0052CC; color: #fff; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 8px; margin-top: 8px; }
+    footer { text-align: center; color: #5E6C84; font-size: 13px; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">RUNS ON ATLASSIAN · ZERO EXTERNAL DATA EGRESS</span>
+      <h1>Decision &amp; ADR Log for Confluence</h1>
+      <p class="sub">Enterprise Architecture Decision Records (ADRs), Page Byline Status Approvals, ISO27001 / SOC2 / J-SOX Audit CSVs &amp; Rovo AI — 100% inside Atlassian Cloud.</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card" id="overview">
+      <h2>1. Quick Start Documentation</h2>
+      <ul>
+        <li><strong>Enterprise Decision &amp; ADR Ledger (Confluence Apps → Decision &amp; ADR Log):</strong> Log Architecture Decision Records (<code>ADR-001</code>+) and governance decisions with lifecycle statuses (<em>Proposed</em>, <em>Accepted</em>, <em>Superseded</em>, <em>Deprecated</em>), owners, and rationale stored in encrypted Forge KVS.</li>
+        <li><strong>Confluence Page Byline &amp; Space Coverage:</strong> Open <em>Decision / ADR Status</em> directly below any Confluence page title to view rationale or approve a spec in one click.</li>
+        <li><strong>Bilingual EN/JA Audit Exports &amp; Rovo AI:</strong> Export English or Japanese (意思決定・ADR監査サマリー) executive briefs and compliance CSVs, or ask <em>Decision ADR Assistant</em> in Atlassian Rovo.</li>
+      </ul>
+    </section>
+    <section class="card" id="security">
+      <h2>2. Data Security, Privacy &amp; Runs on Atlassian Architecture</h2>
+      <table>
+        <thead><tr><th>Security Control</th><th>Decision &amp; ADR Log Implementation</th></tr></thead>
+        <tbody>
+          <tr><td><strong>External Network Egress</strong></td><td><strong>None (0 external domains).</strong> <code>permissions.external</code> is omitted completely so Confluence pages and decision logs never leave Atlassian Cloud.</td></tr>
+          <tr><td><strong>Compute &amp; Storage</strong></td><td>100% Atlassian Forge (<code>nodejs24.x</code>, UI Kit native, <code>@forge/kvs</code> encrypted app storage).</td></tr>
+          <tr><td><strong>Least-Privilege Scopes</strong></td><td><code>read:page:confluence</code>, <code>read:space:confluence</code>, <code>storage:app</code> (strictly read-only on Confluence content).</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card" id="support">
+      <h2>3. Customer Support Portal &amp; Vendor Contact</h2>
+      <p>Submit support requests, onboarding questions, or enterprise procurement inquiries via our public support portal:</p>
+      <p><a class="btn" href="https://github.com/yuminagaoten925-arch/fuurinkazan-atlassian-forge-suite/issues" target="_blank" rel="noreferrer">Open Public Support Portal →</a></p>
+      <p><strong>Support Email:</strong> <a href="mailto:yuminagaoten925@gmail.com">yuminagaoten925@gmail.com</a> (1 business day SLA, EN / JA)<br />
+      <strong>Vendor:</strong> Fuurinkazan Labs / FURINKAZAN CO., LTD. (風林火山株式会社, Japan Corporate No. 4120001262953), 2-3-23-2F Shariji, Ikuno-ku, Osaka 544-0022, Japan</p>
+    </section>
+  </main>
+  <footer>&copy; 2026 Fuurinkazan Labs (FURINKAZAN CO., LTD.) — <a href="./atlassian-suite.html">View All 10 Atlassian Apps</a></footer>
+</body>
+</html>
