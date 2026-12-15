@@ -1,0 +1,33 @@
+# JP Craft Apps / FURINKAZAN CO., LTD. (風林火山株式会社)
+
+> Osaka, Japan software studio building native Japan Shopify Apps, Browserless Global & Japan Data APIs for AI Agents/MCP (Apify), Enterprise Atlassian Forge Apps, and 100% Async Text-Only Japan Shopify Implementation Services.
+
+## Official Corporate Information
+- Legal Name: FURINKAZAN CO., LTD. (風林火山株式会社)
+- Corporate Number (法人番号): 4120001262953
+- Location: 2-3-23-2F Shariji, Ikuno-ku, Osaka 544-0022, Japan
+- Contact: yuminagaoten925@gmail.com
+- Official Site: https://yuminagaoten925-arch.github.io/jp-craft-apps/
+
+## Live Products
+
+### 1. Shopify App Store (Japan Native Apps)
+- **Noshi Studio JP (LIVE on Shopify App Store)**: Live vertical Japanese Washi Noshi (のし) & Mizuhiki (水引) preview + 1-click bulk A4 Noshi sheet printing for Shopify OS 2.0.
+  - Install (Japanese): https://apps.shopify.com/noshi-studio-jp?locale=ja
+  - Install (English): https://apps.shopify.com/noshi-studio-jp
+- Upcoming Suite (5 Additional Japan Shopify Apps): JP Invoice & Receipt Pro, JP Carrier CSV & Delivery Slot (Yamato B2 / Sagawa / Japan Post Shift-JIS), JP Tokushoho & Legal Shield, JP Mall Migrator (Rakuten/Yahoo/BASE CSV), JP Bank & COD Guide.
+
+### 2. Apify Store — 14 Browserless Data APIs for AI Agents & MCP (`jp-data`)
+- Storefront: https://apify.com/jp-data
+- Open-Source MCP Config & 1-Click Examples: https://github.com/yuminagaoten925-arch/japan-global-mcp-data-apis
+- Global Official JSON APIs ($0.80–$1.50 / 1,000 records): SEC EDGAR Filings & XBRL, ClinicalTrials.gov v2 Pipeline, openFDA Recalls & 510(k), Hugging Face Trending AI Radar, Global Remote Tech & AI Jobs.
+- Japan Market Intelligence ($2.50–$3.00 / 1,000 records): Kakaku.com, Yahoo! Shopping Japan, PR TIMES, ITreview, Kabutan, Minkabu, mybest (ASIN/JAN), BOXIL SaaS, Furusato Choice.
+
+### 3. Japan Shopify Localization & Migration Services (100% Async Chat — No Phone/Zoom)
+- Service Overview: https://yuminagaoten925-arch.github.io/jp-craft-apps/services.html
+- Coconala (Yamato B2 / Invoice Setup, 5,000 JPY): https://coconala.com/services/4579317
+- Coconala (Rakuten/BASE to Shopify Migration, 9,000 JPY): https://coconala.com/services/4579262
+- Coconala (4-in-1 Japan Shopify Setup, 12,000 JPY): https://coconala.com/services/4579313
+
+### 4. Fuurinkazan Labs — Enterprise Atlassian Forge Suite
+- Overview (11 Zero-Egress Jira & Confluence Apps): https://yuminagaoten925-arch.github.io/jp-craft-apps/atlassian-suite.html
